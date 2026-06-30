@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0275/krp/v1
+canonical_location: https://kanripo.org/bkk/KR5b0275/krp/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈劍子
+  date: '2015-08-29 00:15:35.959540'
+  source:
+    repository: kanripo
+    path: KR5b0275
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: krp
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0275_000-krp.yaml, hash: 'sha256:0f4c06249a6fafe934da350cf2cb8b5da1064cf51a96fbf3a2f72d5f1fd30e85'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0275_000-krp.markers.yaml, hash: 'sha256:3cc2cd8c49b95aeb9994c1c40583dc1d7c02ff92cb646870ae2868da5b079c52'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0275_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 7013
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:e4c9ecb2047174b751740fbc83745fc54ab9b24ebf5cc1818dc0debacb65a3cd

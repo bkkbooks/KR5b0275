@@ -1,0 +1,43 @@
+canonical_identifier: bkk:krp/KR5b0275/v1
+canonical_location: https://kanripo.org/bkk/KR5b0275/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 靈劍子一卷
+  identifiers:
+    alt_id:
+    - CH2a1441
+    - DZ0570
+  tags:
+    tls-dates: dat04500
+    kr-categories: KR5b
+  source:
+    repository: tls-texts
+    path: data/tls/KR5b0275.xml
+  edition:
+    short: bkk
+editions:
+- {short: HFL, label: 【正統道藏・涵芬樓版】}
+- {short: ZTDZ, label: 【正統道藏・三家本】}
+- {short: krp}
+assets:
+  parts:
+  - {seq: 1, filename: KR5b0275_001.yaml, hash: 'sha256:84007892690b30780ab95ef8180a518e7f334068275218b183f452eeae9ae623'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5b0275_001.markers.yaml, hash: 'sha256:59340c10b537849e921fc7cd92a78c8f102b36f83bf7ace8280a9ecdd5fae70a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5b0275_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 6194
+  label: 靈劍子
+  type: section
+  level: 1
+hash: sha256:10d565513e37a19c553adda6968143dab3c55afe8de1e6ec5e9cf44f571dd52d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

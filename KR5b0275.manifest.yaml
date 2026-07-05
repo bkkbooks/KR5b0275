@@ -18,14 +18,16 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: HFL, label: 【正統道藏・涵芬樓版】}
-- {short: ZTDZ, label: 【正統道藏・三家本】}
-- {short: krp}
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: krp
 assets:
   parts:
-  - {seq: 1, filename: KR5b0275_001.yaml, hash: 'sha256:84007892690b30780ab95ef8180a518e7f334068275218b183f452eeae9ae623'}
+  - {seq: 1, filename: KR5b0275_001.yaml, hash: 'sha256:a40268fdc8e32e70fd551937a4a81980a0575bfa788383b2ba05688657c2edf4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5b0275_001.markers.yaml, hash: 'sha256:59340c10b537849e921fc7cd92a78c8f102b36f83bf7ace8280a9ecdd5fae70a'}
+  - {seq: 1, role: markers, filename: assets/KR5b0275_001.markers.yaml, hash: 'sha256:29eb72bc18c7b1318f9f0736d7edccc8af66a382470810e404bd7b4d92902618'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,7 +39,4 @@ table_of_contents:
   label: 靈劍子
   type: section
   level: 1
-hash: sha256:10d565513e37a19c553adda6968143dab3c55afe8de1e6ec5e9cf44f571dd52d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:faaeb7ca0424fadeb29c0c0951ec96f4cbcce98b64d0f77e8e529caee4d75d7b

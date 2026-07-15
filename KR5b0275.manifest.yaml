@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5b0275/v1
 canonical_location: https://kanripo.org/bkk/KR5b0275/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 靈劍子一卷
   identifiers:
@@ -25,9 +25,9 @@ editions:
 - short: krp
 assets:
   parts:
-  - {seq: 1, filename: KR5b0275_001.yaml, hash: 'sha256:a40268fdc8e32e70fd551937a4a81980a0575bfa788383b2ba05688657c2edf4'}
+  - {seq: 1, filename: KR5b0275_001.yaml, hash: 'sha256:548dac01478f7eaba156cc235060943df835d4c763896660dcea07b31e97e613'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5b0275_001.markers.yaml, hash: 'sha256:29eb72bc18c7b1318f9f0736d7edccc8af66a382470810e404bd7b4d92902618'}
+  - {seq: 1, role: markers, filename: assets/KR5b0275_001.markers.yaml, hash: 'sha256:c730be0e899ee5082bc5b311fc8f67428f72f2cebe8a52e394897e616d50d7be'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,4 +39,7 @@ table_of_contents:
   label: 靈劍子
   type: section
   level: 1
-hash: sha256:faaeb7ca0424fadeb29c0c0951ec96f4cbcce98b64d0f77e8e529caee4d75d7b
+hash: sha256:104fa80150d218006aaa8a14c1ab3589dabd2661638f52cd59765f296df49bf9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
